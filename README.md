@@ -165,6 +165,7 @@ Papers are grouped by their role in the agent pipeline. `Code`, `Data`, `Model`,
 
 - (arXiv 2026) EnvScaler: Scaling Tool-Interactive Environments for Agents [[Paper]](https://arxiv.org/abs/2601.05808) [[Code]](https://github.com/RUC-NLPIR/EnvScaler)
 - (arXiv 2026) Evo-MedAgent: Evolutionary Agent Self-Improvement [[Paper]](https://arxiv.org/abs/2604.14475)
+- (arXiv 2026) MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning [[Paper]](https://arxiv.org/abs/2608.14015) [[Project]](https://fyycs.github.io/medclaw/)
 
 ## Architecture Paradigms
 
